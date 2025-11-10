@@ -47,7 +47,7 @@ Per utilizzare il modello e fare previsioni su nuovi dati.
 ### Prerequisiti
 Assicurati di avere Python installato. Clona questo repository e installa le dipendenze:
 ```bash
-git clone https://github.com/grotolo2001-rgb/previsione_insolvenza.git
+git clone https://github.com/grotolo2001-rgb/corporate-bankruptcy-prediction.git
 cd previsione_insolvenza
 pip install -r requirements.txt
 ```
